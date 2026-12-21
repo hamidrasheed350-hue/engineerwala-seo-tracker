@@ -1,1 +1,2 @@
 fingerprint,priority,alert_type,url,message,recommended_action,source,metric,first_detected,last_seen,occurrences,status
+b7dfddfe97aca18daee4e835,high,major_impression_drop,https://engineerwala.com/basic-car-door-parts/,Search impressions have dropped significantly,"Check indexing, ranking position, query relevance and recent content changes. Compare the page with competing results and restore or expand useful sections.",Search Console,Impressions 47 → 25 (-47%),2026-07-24T06:11:52Z,2026-12-21T10:50:31Z,19,open
