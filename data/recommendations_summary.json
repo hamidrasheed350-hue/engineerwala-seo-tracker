@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T10:50:31Z",
+  "generated_at": "2026-12-22T10:28:07Z",
   "total_recommendations": 246,
   "affected_urls": 89,
   "priority_counts": {
@@ -12,19 +12,19 @@
     "Content": 128,
     "Images": 78,
     "SEO": 28,
-    "Indexing": 10,
-    "Search Performance": 2
+    "Indexing": 11,
+    "Search Performance": 1
   },
   "source_counts": {
     "SEO Audit": 234,
-    "URL Inspection": 10,
-    "Search Console": 2
+    "URL Inspection": 11,
+    "Search Console": 1
   },
   "special_rule_counts": {
     "noindex_in_sitemap": 0,
     "orphan_risk": 0,
     "major_click_drops": 0,
-    "major_impression_drops": 1,
+    "major_impression_drops": 0,
     "slow_inp": 0
   },
   "source_files": {
