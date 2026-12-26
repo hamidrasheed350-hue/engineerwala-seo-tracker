@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-25T10:47:20Z",
-  "total_recommendations": 247,
+  "generated_at": "2026-12-26T10:16:43Z",
+  "total_recommendations": 246,
   "affected_urls": 89,
   "priority_counts": {
     "critical": 0,
     "high": 30,
-    "medium": 188,
+    "medium": 187,
     "low": 29
   },
   "category_counts": {
@@ -13,12 +13,12 @@
     "Images": 78,
     "SEO": 28,
     "Indexing": 11,
-    "Search Performance": 2
+    "Search Performance": 1
   },
   "source_counts": {
     "SEO Audit": 234,
     "URL Inspection": 11,
-    "Search Console": 2
+    "Search Console": 1
   },
   "special_rule_counts": {
     "noindex_in_sitemap": 0,
