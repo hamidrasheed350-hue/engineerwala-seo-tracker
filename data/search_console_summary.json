@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-29T11:13:48Z",
+  "generated_at": "2026-12-30T10:53:39Z",
   "site_url": "https://engineerwala.com/",
   "permission_level": "siteFullUser",
   "data_state": "final",
   "final_data_delay_days": 3,
   "current_period": {
-    "start_date": "2026-12-20",
-    "end_date": "2026-12-26",
+    "start_date": "2026-12-21",
+    "end_date": "2026-12-27",
     "clicks": 1.0,
-    "impressions": 63.0,
-    "ctr_percent": 1.59,
-    "position": 19.94
+    "impressions": 53.0,
+    "ctr_percent": 1.89,
+    "position": 17.09
   },
   "previous_period": {
-    "start_date": "2026-12-13",
-    "end_date": "2026-12-19",
+    "start_date": "2026-12-14",
+    "end_date": "2026-12-20",
     "clicks": 1.0,
-    "impressions": 66.0,
-    "ctr_percent": 1.52,
-    "position": 13.62
+    "impressions": 74.0,
+    "ctr_percent": 1.35,
+    "position": 16.36
   },
-  "page_count": 17
+  "page_count": 9
 }
